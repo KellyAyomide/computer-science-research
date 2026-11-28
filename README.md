@@ -1,16 +1,20 @@
-# Computer Science Research Laboratory
+# Computer Science Research
 
-A workspace for systematic inquiry, reproducible experiments and scientific writing.
+My journey learning to ask scientific questions, read research papers and conduct simple computing experiments, with an interest in cybersecurity and DFIR.
 
-## Research workflow
-1. Define a focused question and review prior work.
-2. Formulate a hypothesis and select baselines and metrics.
-3. Run controlled experiments and retain raw results.
-4. Analyze uncertainty, limitations and alternative explanations.
-5. Publish methods, code and findings with citations.
+## What I'm learning
+- Research questions and scientific methods
+- Reading and understanding research papers
+- Designing experiments and interpreting results
 
-## First study
-Compare sorting algorithm performance across input sizes and distributions. See [experiment plan](experiments/sorting-benchmark/README.md).
+## Start here
+- [Beginner research notes](notes/README.md)
+- [Paper review template](literature-reviews/TEMPLATE.md)
+- [First experiment: sorting algorithms](experiments/sorting-benchmark/README.md)
 
-## Standards
-Record environment, dependencies, seeds, data provenance and ethical considerations. Distinguish proposed work from verified results.
+## Progress
+- [ ] Read and summarize my first research paper
+- [ ] Formulate a research question
+- [ ] Run a small experiment and document the results
+
+This repository records learning and reproducible experiments, not published research claims.
